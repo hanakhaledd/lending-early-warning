@@ -4,7 +4,7 @@ Dashboard for the bachelor thesis *Early Warning for DeFi Exploits: Supervised D
 Behaviour in Lending Protocols Using Cross-Protocol Holdout Evaluation* (Hana Khaled Maher Atef, German International
 University).
 
-**Open the dashboard:** https://your-app-name.streamlit.app
+**Open the dashboard:** [https://your-app-name.streamlit.app](https://lending-early-warning.streamlit.app/)
 
 ## What it shows
 - **Thesis results** – every account of the thesis results, scored by a model that never saw its lending protocol
