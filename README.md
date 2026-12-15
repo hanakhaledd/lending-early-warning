@@ -32,5 +32,6 @@ The live scanner needs a free Etherscan API key (https://etherscan.io/apis). Typ
 | `contract_code.py` | reads the contracts a wallet deployed and builds the 13 code features |
 | `code_recovery.py` | recovers the code of contracts that deleted themselves |
 | `models/frozen_models.pkl` | the three trained models |
+| `model_parts.py` | log(1 + x) step used by the saved Logistic Regression model |
 | `data/dashboard_scores_v3.csv` | scores and explanations shown in the Thesis results view |
 | `data/examples.csv` | example wallets for the live scanner |
