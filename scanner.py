@@ -35,9 +35,10 @@ class Rejected(Exception):
 # ---------------------------------------------------------------- frozen models
 def load_frozen(path):
     """Load the three trained models, the 45 feature names and the class medians used for comparison."""
-    import cloudpickle
+    import pickle
+    import model_parts  # noqa: F401  (the saved Logistic Regression model uses its log(1 + x) step)
     with open(path, "rb") as fh:
-        d = cloudpickle.load(fh)
+        d = pickle.load(fh)
     assert len(d["features"]) == 45
     return d["models"], d["features"], d["ref"]
 
