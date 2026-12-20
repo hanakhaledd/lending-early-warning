@@ -1,0 +1,23 @@
+{
+ "before": {
+  "incidents": 55,
+  "protocols": 48,
+  "attackers_h0": 56,
+  "normal_h0": 347
+ },
+ "after": {
+  "incidents": 52,
+  "protocols": 46,
+  "attackers_h0": 53,
+  "normal_h0": 317
+ },
+ "c1_incidents": [
+  "20200419_LendfMe",
+  "20200912_bzx"
+ ],
+ "c2_incidents": [
+  "20230317_ParaSpaceNFT"
+ ],
+ "identity_groups_spanning_protocols": 4,
+ "links": 7
+}

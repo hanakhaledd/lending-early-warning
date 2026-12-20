@@ -1,0 +1,10 @@
+# secrets: never commit keys
+.streamlit/secrets.toml
+.env
+*.key
+# caches and local files
+__pycache__/
+*.pyc
+api_cache*/
+.ipynb_checkpoints/
+.DS_Store

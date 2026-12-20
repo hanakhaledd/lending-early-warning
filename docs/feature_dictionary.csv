@@ -1,0 +1,47 @@
+feature,group,feature_set,meaning,computed_from,only_data_before_cutoff,in_primary_32,in_expanded_45,note
+account_age_days,Account history,primary behavioural,Days since the wallet's first activity,wallet history,yes,yes,yes,Strong but simple signal: run a robustness check without it.
+n_out_total,Account history,primary behavioural,Transactions the wallet has ever sent (from its nonce),wallet history,yes,yes,yes,
+n_out_30d,Activity and frequency,primary behavioural,Transactions sent in the last 30 days,wallet history,yes,yes,yes,
+n_out_7d,Activity and frequency,primary behavioural,... last 7 days,wallet history,yes,yes,yes,
+n_out_24h,Activity and frequency,primary behavioural,... last 24 hours,wallet history,yes,yes,yes,
+n_out_1h,Activity and frequency,primary behavioural,... last hour,wallet history,yes,yes,yes,
+n_in_30d,Activity and frequency,primary behavioural,"Normal transactions received, 30 days",wallet history,yes,yes,yes,
+n_internal_in_30d,Activity and frequency,primary behavioural,"Value received from contracts, 30 days",wallet history,yes,yes,yes,
+n_token_tx_30d,Token and value flow,primary behavioural,"Token transfers, 30 days",wallet history,yes,yes,yes,
+n_distinct_tokens_30d,Token and value flow,primary behavioural,"Different tokens used, 30 days",wallet history,yes,yes,yes,
+n_distinct_to_30d,Activity and frequency,primary behavioural,"Different addresses the wallet sent to, 30 days",wallet history,yes,yes,yes,
+iat_median_min_30d,Timing and sequence,primary behavioural,Typical minutes between sent transactions (empty if < 2),wallet history,yes,yes,yes,
+iat_min_min_30d,Timing and sequence,primary behavioural,Shortest gap between sent transactions (empty if < 2),wallet history,yes,yes,yes,
+burstiness_30d,Timing and sequence,primary behavioural,"How bursty the timing is, -1 regular to +1 bursty (empty if < 3)",wallet history,yes,yes,yes,
+gas_used_mean_30d,Gas usage,primary behavioural,Average gas used per sent transaction,wallet history,yes,yes,yes,
+gas_used_max_30d,Gas usage,primary behavioural,Largest gas used in one transaction,wallet history,yes,yes,yes,
+share_gas_over_1m_30d,Gas usage,primary behavioural,Share of transactions using over 1 million gas,wallet history,yes,yes,yes,
+fail_ratio_30d,Failed transactions,primary behavioural,Share of failed transactions,wallet history,yes,yes,yes,
+n_failed_30d,Failed transactions,primary behavioural,Number of failed transactions,wallet history,yes,yes,yes,
+n_contracts_created,Contract deployment,primary behavioural,Contracts the wallet ever deployed,wallet history,yes,yes,yes,
+n_contracts_created_30d,Contract deployment,primary behavioural,"Contracts deployed, 30 days",wallet history,yes,yes,yes,
+creation_input_kb_max,Contract deployment,primary behavioural,Size of the largest deployed contract (KB),wallet history,yes,yes,yes,
+n_calls_to_own_contracts_30d,Contract deployment,primary behavioural,Calls to contracts the wallet created,wallet history,yes,yes,yes,
+n_approvals_30d,Token and value flow,primary behavioural,Token spending approvals given,wallet history,yes,yes,yes,
+n_calls_to_victim_before,Protocol interaction,"behavioural, sensitivity check only",Earlier calls to the protocol's contracts,wallet history + protocol contract list,yes,no,no,"Excluded from the primary model: normal users are sampled from protocol users, so this difference is partly created by the sampling design. Used only in a sensitivity check."
+eth_in_30d,Token and value flow,primary behavioural,"Native coin received, 30 days",wallet history,yes,yes,yes,
+eth_out_30d,Token and value flow,primary behavioural,"Native coin sent, 30 days",wallet history,yes,yes,yes,
+funded_by_mixer,Account history,primary behavioural,Received money from Tornado Cash,wallet history + public mixer list,yes,yes,yes,
+first_funding_is_internal,Account history,primary behavioural,First money came from a contract,wallet history,yes,yes,yes,
+hours_since_last_activity,Account history,primary behavioural,Hours since the wallet last did anything,wallet history,yes,yes,yes,
+has_created_contract,Contract deployment,primary behavioural,1 if the wallet ever deployed a contract,wallet history,yes,yes,yes,
+hours_since_last_creation_f,Contract deployment,primary behavioural,Hours since the last deployment (100000 = never),wallet history,yes,yes,yes,
+hours_since_first_funding_f,Account history,primary behavioural,Hours since the wallet first received money (100000 = never),wallet history,yes,yes,yes,
+code_n_contracts,Contract code,contract code,Number of deployed contracts whose code could be read,bytecode of contracts the account deployed before the cutoff,yes,no,yes,Accounts without deployed contracts get 0.
+code_kb_max,Contract code,contract code,Size of the largest deployed contract code (KB),bytecode of contracts the account deployed before the cutoff,yes,no,yes,Accounts without deployed contracts get 0.
+code_calls_max,Contract code,contract code,Largest number of calls to other contracts in one deployed contract,bytecode of contracts the account deployed before the cutoff,yes,no,yes,Accounts without deployed contracts get 0.
+code_has_flashloan,Contract code,contract code,Whether a deployed contract uses flash-loan functions (yes/no),bytecode of contracts the account deployed before the cutoff,yes,no,yes,Accounts without deployed contracts get 0.
+code_n_flash_max,Contract code,contract code,Largest number of different flash-loan functions in one contract,bytecode of contracts the account deployed before the cutoff,yes,no,yes,Accounts without deployed contracts get 0.
+code_has_lending,Contract code,contract code,"Whether a deployed contract calls lending functions such as borrow, mint, redeem or liquidate (yes/no)",bytecode of contracts the account deployed before the cutoff,yes,no,yes,Accounts without deployed contracts get 0.
+code_n_lending_max,Contract code,contract code,Largest number of different lending functions in one contract,bytecode of contracts the account deployed before the cutoff,yes,no,yes,Accounts without deployed contracts get 0.
+code_has_swap,Contract code,contract code,Whether a deployed contract swaps tokens on an exchange (yes/no),bytecode of contracts the account deployed before the cutoff,yes,no,yes,Accounts without deployed contracts get 0.
+code_has_oracle,Contract code,contract code,Whether a deployed contract reads prices or pool reserves (yes/no),bytecode of contracts the account deployed before the cutoff,yes,no,yes,Accounts without deployed contracts get 0.
+code_n_categories_max,Contract code,contract code,"Largest number of the four building blocks (flash loan, lending, swap, price reading) combined in one contract",bytecode of contracts the account deployed before the cutoff,yes,no,yes,Accounts without deployed contracts get 0.
+code_has_selfdestruct,Contract code,contract code,Whether a deployed contract can delete itself (yes/no),bytecode of contracts the account deployed before the cutoff,yes,no,yes,Accounts without deployed contracts get 0.
+code_has_create,Contract code,contract code,Whether a deployed contract can create further contracts (yes/no),bytecode of contracts the account deployed before the cutoff,yes,no,yes,Accounts without deployed contracts get 0.
+code_selectors_max,Contract code,contract code,Largest number of distinct functions offered by one deployed contract,bytecode of contracts the account deployed before the cutoff,yes,no,yes,Accounts without deployed contracts get 0.

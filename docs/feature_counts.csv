@@ -1,0 +1,6 @@
+feature_set,count,role
+Behavioural features calculated,33,Calculated during feature construction
+Primary behavioural model features,32,"Used in the main models (RQ1, RQ2, RQ3)"
+Sensitivity feature,1,"n_calls_to_victim_before, used only in a robustness check"
+Contract-code features,13,Additional analysis for RQ3
+Expanded feature set,45,32 primary behavioural + 13 contract-code features

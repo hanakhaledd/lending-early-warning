@@ -1,0 +1,48 @@
+{
+ "primary_model_features": [
+  "account_age_days",
+  "n_out_total",
+  "n_out_30d",
+  "n_out_7d",
+  "n_out_24h",
+  "n_out_1h",
+  "n_in_30d",
+  "n_internal_in_30d",
+  "n_token_tx_30d",
+  "n_distinct_tokens_30d",
+  "n_distinct_to_30d",
+  "iat_median_min_30d",
+  "iat_min_min_30d",
+  "burstiness_30d",
+  "gas_used_mean_30d",
+  "gas_used_max_30d",
+  "share_gas_over_1m_30d",
+  "fail_ratio_30d",
+  "n_failed_30d",
+  "n_contracts_created",
+  "n_contracts_created_30d",
+  "creation_input_kb_max",
+  "n_calls_to_own_contracts_30d",
+  "n_approvals_30d",
+  "eth_in_30d",
+  "eth_out_30d",
+  "funded_by_mixer",
+  "first_funding_is_internal",
+  "hours_since_last_activity",
+  "has_created_contract",
+  "hours_since_last_creation_f",
+  "hours_since_first_funding_f"
+ ],
+ "sensitivity_features": [
+  "n_calls_to_victim_before"
+ ],
+ "label": "label",
+ "holdout_group": "protocol",
+ "identity_group": "identity_group",
+ "horizon": "horizon_h",
+ "robustness_flags": [
+  "confidence",
+  "attack_tx_source",
+  "review_established_account"
+ ]
+}

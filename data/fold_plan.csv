@@ -1,0 +1,173 @@
+horizon_h,protocol,attackers,normal,both_classes,per_protocol_metrics
+0,0vix,1,10,True,True
+0,Abracadabra,3,17,True,True
+0,Ajna,1,1,True,False
+0,Alkemi,1,4,True,False
+0,Bao,1,0,False,False
+0,BiFi,1,1,True,False
+0,Bonq,1,10,True,True
+0,Compound,1,10,True,True
+0,Cream Finance,2,20,True,True
+0,Curve LlamaLend,1,10,True,True
+0,Euler,1,10,True,True
+0,HopeLend,1,10,True,True
+0,Inverse Finance,1,10,True,True
+0,Kashi,2,3,True,False
+0,Lava Lending,2,20,True,True
+0,Lodestar,1,10,True,True
+0,MahaLend,1,2,True,False
+0,Market.xyz,1,10,True,True
+0,MetaLend,1,0,False,False
+0,Midas Capital,1,10,True,True
+0,Minterest,1,10,True,True
+0,Morpho Blue,1,10,True,True
+0,Nereus/NXUSD,1,0,False,False
+0,Onyx,2,20,True,True
+0,Paribus,1,10,True,True
+0,Pawnfi,1,10,True,True
+0,Prime,1,10,True,True
+0,Prisma,1,10,True,True
+0,Radiant,1,10,True,True
+0,Rari Fuse,1,10,True,True
+0,Resupply,1,0,False,False
+0,Roe Finance,1,2,True,False
+0,Seneca,1,0,False,False
+0,Sentiment,1,10,True,True
+0,Shezmu,1,0,False,False
+0,Silo,1,0,False,False
+0,Sturdy,1,10,True,True
+0,Themis,1,10,True,True
+0,UniLend,2,1,True,False
+0,UwU Lend,1,10,True,True
+0,Wise Lending,1,3,True,False
+0,XCarnival,1,0,False,False
+0,Zenterest,1,0,False,False
+0,bZx,1,0,False,False
+0,dForce,1,3,True,False
+0,kTAF market,1,0,False,False
+1,0vix,0,10,False,False
+1,Abracadabra,1,17,True,True
+1,Ajna,1,1,True,False
+1,Alkemi,1,3,True,False
+1,Bao,1,0,False,False
+1,BiFi,1,1,True,False
+1,Bonq,1,8,True,True
+1,Compound,1,10,True,True
+1,Cream Finance,1,20,True,True
+1,Curve LlamaLend,0,9,False,False
+1,Euler,1,10,True,True
+1,HopeLend,1,9,True,True
+1,Inverse Finance,0,10,False,False
+1,Kashi,2,3,True,False
+1,Lava Lending,2,18,True,True
+1,Lodestar,1,10,True,True
+1,MahaLend,1,2,True,False
+1,Market.xyz,1,10,True,True
+1,MetaLend,1,0,False,False
+1,Midas Capital,0,10,False,False
+1,Minterest,0,10,False,False
+1,Morpho Blue,1,10,True,True
+1,Nereus/NXUSD,1,0,False,False
+1,Onyx,0,20,False,False
+1,Paribus,1,8,True,True
+1,Pawnfi,1,10,True,True
+1,Prime,0,9,False,False
+1,Prisma,0,10,False,False
+1,Radiant,1,10,True,True
+1,Rari Fuse,1,10,True,True
+1,Roe Finance,1,2,True,False
+1,Seneca,1,0,False,False
+1,Sentiment,1,10,True,True
+1,Sturdy,0,10,False,False
+1,Themis,0,10,False,False
+1,UniLend,2,1,True,False
+1,UwU Lend,1,10,True,True
+1,Wise Lending,0,3,False,False
+1,XCarnival,1,0,False,False
+1,Zenterest,1,0,False,False
+1,bZx,1,0,False,False
+1,dForce,1,3,True,False
+1,kTAF market,1,0,False,False
+6,0vix,0,10,False,False
+6,Abracadabra,1,17,True,True
+6,Ajna,0,1,False,False
+6,Alkemi,0,3,False,False
+6,Bao,1,0,False,False
+6,BiFi,0,1,False,False
+6,Bonq,1,8,True,True
+6,Compound,1,10,True,True
+6,Cream Finance,1,20,True,True
+6,Curve LlamaLend,0,9,False,False
+6,Euler,1,10,True,True
+6,HopeLend,1,9,True,True
+6,Inverse Finance,0,10,False,False
+6,Kashi,1,2,True,False
+6,Lava Lending,1,18,True,True
+6,Lodestar,1,10,True,True
+6,MahaLend,1,2,True,False
+6,Market.xyz,1,10,True,True
+6,MetaLend,1,0,False,False
+6,Midas Capital,0,10,False,False
+6,Minterest,0,10,False,False
+6,Morpho Blue,1,10,True,True
+6,Nereus/NXUSD,1,0,False,False
+6,Onyx,0,18,False,False
+6,Paribus,0,8,False,False
+6,Pawnfi,1,10,True,True
+6,Prime,0,9,False,False
+6,Prisma,0,10,False,False
+6,Radiant,1,10,True,True
+6,Rari Fuse,0,9,False,False
+6,Roe Finance,1,2,True,False
+6,Seneca,1,0,False,False
+6,Sentiment,0,10,False,False
+6,Sturdy,0,10,False,False
+6,Themis,0,10,False,False
+6,UniLend,2,0,False,False
+6,UwU Lend,1,10,True,True
+6,Wise Lending,0,3,False,False
+6,Zenterest,1,0,False,False
+6,bZx,1,0,False,False
+6,dForce,0,3,False,False
+6,kTAF market,1,0,False,False
+24,0vix,0,10,False,False
+24,Abracadabra,1,17,True,True
+24,Ajna,0,1,False,False
+24,Alkemi,0,3,False,False
+24,Bao,1,0,False,False
+24,BiFi,0,1,False,False
+24,Bonq,0,8,False,False
+24,Compound,1,10,True,True
+24,Cream Finance,1,19,True,True
+24,Curve LlamaLend,0,9,False,False
+24,Euler,1,10,True,True
+24,HopeLend,1,9,True,True
+24,Inverse Finance,0,10,False,False
+24,Kashi,1,2,True,False
+24,Lava Lending,1,18,True,True
+24,Lodestar,1,10,True,True
+24,MahaLend,1,2,True,False
+24,Market.xyz,0,10,False,False
+24,MetaLend,1,0,False,False
+24,Midas Capital,0,10,False,False
+24,Minterest,0,10,False,False
+24,Morpho Blue,1,9,True,True
+24,Nereus/NXUSD,1,0,False,False
+24,Onyx,0,17,False,False
+24,Paribus,0,8,False,False
+24,Pawnfi,1,10,True,True
+24,Prime,0,9,False,False
+24,Prisma,0,10,False,False
+24,Radiant,1,10,True,True
+24,Rari Fuse,0,9,False,False
+24,Roe Finance,1,2,True,False
+24,Seneca,1,0,False,False
+24,Sentiment,0,10,False,False
+24,Sturdy,0,10,False,False
+24,Themis,0,10,False,False
+24,UniLend,2,0,False,False
+24,UwU Lend,1,10,True,True
+24,Wise Lending,0,3,False,False
+24,Zenterest,1,0,False,False
+24,dForce,0,3,False,False
+24,kTAF market,1,0,False,False

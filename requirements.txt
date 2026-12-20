@@ -1,0 +1,15 @@
+# Dashboard (Streamlit Community Cloud installs this file) and the analysis notebooks.
+streamlit==1.67.0
+scikit-learn==1.6.1
+xgboost==3.4.1
+shap==0.54.1
+imbalanced-learn==0.14.2
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+altair==6.3.0
+pyarrow==26.0.1
+requests==2.34.2
+matplotlib==3.11.2
+tqdm==4.70.2
+pycryptodome==4.8.0

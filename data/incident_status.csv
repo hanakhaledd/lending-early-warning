@@ -1,0 +1,87 @@
+incident_id,protocol,chain,confidence,attack_tx_source,status,reason
+20200419_LendfMe,Lendf.Me (dForce),mainnet,high,poc,excluded,attacker called the victim before the documented attack tx (PoC lists one example tx of a multi-tx attack): earlier attack steps would leak into features
+20200912_bzx,bZx,mainnet,high,poc,excluded,attacker called the victim before the documented attack tx (PoC lists one example tx of a multi-tx attack): earlier attack steps would leak into features
+20210830_CreamFinance,Cream Finance,mainnet,high,recovered_from_fork_block,included,
+20211027_CreamFinance,Cream Finance,mainnet,high,poc,included,
+20211123_Ploutoz,Ploutoz,bsc,high,poc,excluded,chain not available on free APIs
+20220313_HundredFinance,Hundred Finance,gnosis,high,poc,excluded,the free fallback service for this chain was rate-limited / unavailable while downloading wallet histories
+20220315_AgaveFinance,Agave,gnosis,high,poc,excluded,the free fallback service for this chain was rate-limited / unavailable while downloading wallet histories
+20220415_RikkeiFinance,Rikkei Finance,bsc,high,poc,excluded,chain not available on free APIs
+20220428_DEUSDAO,DEUS,fantom,medium,poc,excluded,chain not available on free APIs
+20220430_RariCapitalFeiProtocol,Rari Fuse,mainnet,high,recovered_from_fork_block,included,
+20220508_FortressLoans,Fortress Loans,bsc,high,poc,excluded,chain not available on free APIs
+20220616_InverseFinance,Inverse Finance,mainnet,high,recovered_from_fork_block,included,
+20220626_XCarnival,XCarnival,mainnet,high,poc,included,
+20220710_OmniNFT,Omni,mainnet,high,poc,excluded,no attack tx in the PoC and fork-block recovery not accepted
+20220906_NXUSD,Nereus/NXUSD,avalanche,high,poc,included,
+20221024_Market,Market.xyz,polygon,high,poc,included,
+20221108_Kashi,Kashi,mainnet,high,poc,included,
+20221211_Lodestar,Lodestar,arbitrum,high,poc,included,
+20230111_RoeFinance,Roe Finance,mainnet,high,poc,included,
+20230116_MidasCapital,Midas Capital,polygon,high,poc,included,
+20230202_BonqDAO,Bonq,polygon,high,poc,included,
+20230210_dForce,dForce,arbitrum,high,poc,included,
+20230217_Platypusdefi,Platypus,avalanche,medium,poc,excluded,the free fallback service for this chain was rate-limited / unavailable while downloading wallet histories
+20230313_EulerFinance,Euler,mainnet,high,poc,included,
+20230317_ParaSpaceNFT,ParaSpace,mainnet,high,poc,excluded,documented tx sender is likely BlockSec's rescue (it intercepted the attack and reused the exploit); original attacker not identified
+20230405_Sentiment,Sentiment,arbitrum,high,poc,included,
+20230411_Paribus,Paribus,arbitrum,high,poc,included,
+20230415_HundredFinance,Hundred Finance,optimism,high,poc,excluded,the free fallback service for this chain was rate-limited / unavailable while downloading wallet histories
+20230427_Silofinance,Silo,mainnet,high,poc,excluded,no attack tx in the PoC and fork-block recovery not accepted
+20230428_0vix,0vix,polygon,high,poc,included,
+20230612_SturdyFinance,Sturdy,mainnet,high,poc,included,
+20230617_MidasCapitalXYZ,Midas Capital,bsc,high,poc,excluded,chain not available on free APIs
+20230617_Pawnfi,Pawnfi,mainnet,high,poc,included,
+20230620_MIMSpell,Abracadabra,mainnet,high,poc,included,
+20230628_Themis,Themis,arbitrum,high,poc,included,
+20230704_BaoCommunity,Bao,mainnet,high,poc,included,
+20230818_ExactlyProtocol,Exactly,optimism,high,poc,excluded,the free fallback service for this chain was rate-limited / unavailable while downloading wallet histories
+20231013_WiseLending,Wise Lending,mainnet,high,poc,excluded,only a front-runner/whitehat is documented (original attacker unknown)
+20231018_Hopelend,HopeLend,mainnet,high,poc,included,
+20231019_kTAF,kTAF market,mainnet,medium,poc,included,
+20231101_OnyxProtocol,Onyx,mainnet,high,poc,included,
+20231111_MahaLend,MahaLend,mainnet,high,poc,included,
+20231125_MetaLend,MetaLend,mainnet,high,poc,included,
+20231202_bZxProtocol,bZx,mainnet,high,poc,included,
+20231230_ChannelsFinance,Channels,bsc,high,poc,excluded,chain not available on free APIs
+20231231_Channels,Channels,bsc,high,poc,excluded,chain not available on free APIs
+20240102_RadiantCapital,Radiant,arbitrum,high,poc,included,
+20240112_WiseLending,Wise Lending,mainnet,high,poc,included,
+20240130_MIMSpell,Abracadabra,mainnet,high,poc,included,
+20240215_DualPools,DualPools,bsc,high,poc,excluded,chain not available on free APIs
+20240223_CompoundUni,Compound,mainnet,high,poc,included,
+20240223_BlueberryProtocol,Blueberry,mainnet,high,poc,excluded,only a front-runner/whitehat is documented (original attacker unknown)
+20240228_Seneca,Seneca,mainnet,medium,poc,included,
+20240328_LavaLending,Lava Lending,arbitrum,high,poc,included,
+20240329_PrismaFi,Prisma,mainnet,medium,poc,included,
+20240401_OpenLeverage,OpenLeverage,bsc,high,poc,excluded,chain not available on free APIs
+20240412_SumerMoney,Sumer Money,base,high,poc,excluded,chain not available on free APIs
+20240514_SonneFinance,Sonne,optimism,high,poc,excluded,chain not available on free APIs
+20240610_UwULend,UwU Lend,mainnet,high,poc,included,
+20240714_Minterest,Minterest,mantle,high,poc,included,
+20240816_Zenterest,Zenterest,mainnet,high,poc,included,
+20240920_Shezmu,Shezmu,mainnet,medium,poc,included,
+20240926_OnyxDAO,Onyx,mainnet,high,poc,included,
+20241002_LavaLending,Lava Lending,arbitrum,high,poc,included,
+20241013_MorphoBlue,Morpho Blue,mainnet,high,poc,included,
+20241026_CompoundFork,CompoundFork (Base),base,medium,poc,excluded,chain not available on free APIs
+20241119_PolterFinance,Polter,fantom,high,poc,excluded,chain not available on free APIs
+20250112_Unilend,UniLend,mainnet,high,poc,included,
+20250118_Paribus,Paribus,arbitrum,high,poc,excluded,attack tx block 296699641 is before the PoC fork block 296699666
+20250227_VenusZKSync,Venus,zksync,high,poc,excluded,chain not available on free APIs
+20250407_AmpKashi,Kashi,mainnet,high,poc,included,
+20250426_ImpermaxV3,Impermax,base,high,poc,excluded,chain not available on free APIs
+20250625_SiloFinance,Silo,mainnet,medium,poc,included,
+20250626_ResupplyFi,Resupply,mainnet,high,poc,included,
+20250721_BoJLeverageMarket,BoJ Leverage Market,base,medium,poc,excluded,chain not available on free APIs
+20251004_MIMSpell3,Abracadabra,mainnet,high,poc,included,
+20251104_Moonwell,Moonwell,base,high,poc,excluded,chain not available on free APIs
+20260215_Moonwell,Moonwell,base,high,poc,excluded,chain not available on free APIs
+20260302_CurveLlamaLend,Curve LlamaLend,mainnet,high,poc,included,
+20260310_AlkemiEarn,Alkemi,mainnet,high,poc,included,
+20260315_VenusTHE,Venus,bsc,high,poc,excluded,chain not available on free APIs
+20260828_AjnaFinance,Ajna,mainnet,high,poc,included,
+20260905_SecuredFi,Secured Finance,mainnet,high,poc,excluded,only a front-runner/whitehat is documented (original attacker unknown)
+20260909_ZentraFinance,Zentra,citrea,high,poc,excluded,chain not available on free APIs
+20260916_PrimeFinance,Prime,hyperevm,medium,poc,included,
+20261017_BiFi,BiFi,mainnet,high,poc,included,
