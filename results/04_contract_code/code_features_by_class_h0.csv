@@ -1,0 +1,14 @@
+feature,attackers: share > 0,attackers: median among deployers,normal: share > 0,normal: median among deployers
+code_n_contracts,77.4,2.0,18.0,2.0
+code_kb_max,77.4,14.31,18.0,2.12
+code_calls_max,77.4,50.0,18.0,4.0
+code_has_flashloan,67.9,1.0,4.7,0.0
+code_n_flash_max,67.9,2.0,4.7,0.0
+code_has_lending,45.3,1.0,2.2,0.0
+code_n_lending_max,45.3,1.0,2.2,0.0
+code_has_swap,50.9,1.0,4.7,0.0
+code_has_oracle,28.3,0.0,5.0,0.0
+code_n_categories_max,71.7,3.0,5.7,0.0
+code_has_selfdestruct,32.1,0.0,3.5,0.0
+code_has_create,58.5,1.0,4.7,0.0
+code_selectors_max,77.4,33.0,15.8,12.0

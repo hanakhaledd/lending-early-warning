@@ -1,0 +1,343 @@
+row,protocol,label,score,pred,threshold,params,n_train,n_excluded_identity
+0,0vix,0,0.07364453926502301,0,0.3,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+1,0vix,0,0.01,0,0.3,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+2,0vix,0,0.0,0,0.3,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+3,0vix,0,0.335,1,0.3,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+4,0vix,0,0.0,0,0.3,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+5,0vix,0,0.07364453926502301,0,0.3,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+6,0vix,0,0.07364453926502301,0,0.3,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+7,0vix,0,0.07364453926502301,0,0.3,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+8,0vix,0,0.07364453926502301,0,0.3,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+9,0vix,0,0.07364453926502301,0,0.3,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+10,Abracadabra,1,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+11,Abracadabra,0,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+12,Abracadabra,0,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+13,Abracadabra,0,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+14,Abracadabra,0,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+15,Abracadabra,0,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+16,Abracadabra,0,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+17,Abracadabra,0,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+18,Abracadabra,0,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+19,Abracadabra,0,0.0021081488428783914,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+20,Abracadabra,0,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+21,Abracadabra,0,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+22,Abracadabra,0,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+23,Abracadabra,0,0.0021081488428783914,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+24,Abracadabra,0,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+25,Abracadabra,0,0.0021081488428783914,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+26,Abracadabra,0,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+27,Abracadabra,0,0.07518942877881615,0,0.47,"{'min_samples_leaf': 1, 'class_weight': None}",324,0
+28,Ajna,0,0.11,0,0.12,"{'min_samples_leaf': 1, 'class_weight': None}",340,0
+29,Ajna,1,0.225,1,0.12,"{'min_samples_leaf': 1, 'class_weight': None}",340,0
+30,Alkemi,0,0.065453322057611,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",337,1
+31,Alkemi,0,0.065453322057611,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",337,1
+32,Alkemi,0,0.065453322057611,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",337,1
+33,Alkemi,1,0.065453322057611,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",337,1
+34,Bao,1,0.04,0,0.145,"{'min_samples_leaf': 1, 'class_weight': None}",341,0
+35,BiFi,0,0.06646324889612239,0,0.45,"{'min_samples_leaf': 1, 'class_weight': None}",339,1
+36,BiFi,1,0.06646324889612239,0,0.45,"{'min_samples_leaf': 1, 'class_weight': None}",339,1
+37,Bonq,0,0.0007135930176175853,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+38,Bonq,0,0.07022586517750799,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+39,Bonq,0,0.07022586517750799,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+40,Bonq,0,0.07022586517750799,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+41,Bonq,0,0.07022586517750799,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+42,Bonq,0,0.07022586517750799,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+43,Bonq,0,0.07022586517750799,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+44,Bonq,0,0.07022586517750799,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+45,Bonq,1,0.07022586517750799,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+46,Compound,0,0.07430753869812673,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+47,Compound,0,0.07430753869812673,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+48,Compound,0,0.0,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+49,Compound,0,0.07430753869812673,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+50,Compound,0,0.45,1,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+51,Compound,0,0.07430753869812673,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+52,Compound,0,0.07430753869812673,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+53,Compound,0,0.07430753869812673,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+54,Compound,0,0.07430753869812673,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+55,Compound,0,0.0,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+56,Compound,1,0.44,1,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+57,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+58,Cream Finance,0,0.0,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+59,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+60,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+61,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+62,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+63,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+64,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+65,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+66,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+67,Cream Finance,1,0.69,1,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+68,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+69,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+70,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+71,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+72,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+73,Cream Finance,0,0.0,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+74,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+75,Cream Finance,0,0.0,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+76,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+77,Cream Finance,0,0.07757244799762388,0,0.33,"{'min_samples_leaf': 1, 'class_weight': None}",321,0
+78,Curve LlamaLend,0,0.07446214397090761,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+79,Curve LlamaLend,0,0.07446214397090761,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+80,Curve LlamaLend,0,0.07446214397090761,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+81,Curve LlamaLend,0,0.405,1,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+82,Curve LlamaLend,0,0.07446214397090761,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+83,Curve LlamaLend,0,0.07446214397090761,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+84,Curve LlamaLend,0,0.07446214397090761,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+85,Curve LlamaLend,0,0.07446214397090761,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+86,Curve LlamaLend,0,0.07446214397090761,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+87,Euler,0,0.0,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+88,Euler,0,0.07135380387235352,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+89,Euler,0,0.04,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+90,Euler,0,0.07135380387235352,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+91,Euler,0,0.07135380387235352,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+92,Euler,0,0.07135380387235352,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+93,Euler,0,0.07135380387235352,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+94,Euler,0,0.07135380387235352,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+95,Euler,0,0.07135380387235352,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+96,Euler,0,0.07135380387235352,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+97,Euler,1,0.07135380387235352,0,0.39,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+98,HopeLend,0,0.07573567172696256,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+99,HopeLend,0,0.07573567172696256,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+100,HopeLend,0,0.07573567172696256,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+101,HopeLend,0,0.07573567172696256,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+102,HopeLend,0,0.07573567172696256,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+103,HopeLend,0,0.07573567172696256,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+104,HopeLend,0,0.07573567172696256,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+105,HopeLend,0,0.07573567172696256,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+106,HopeLend,0,0.07573567172696256,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+107,HopeLend,1,0.465,1,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+108,Inverse Finance,0,0.07542801874050181,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+109,Inverse Finance,0,0.06,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+110,Inverse Finance,0,0.07542801874050181,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+111,Inverse Finance,0,0.07542801874050181,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+112,Inverse Finance,0,0.07542801874050181,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+113,Inverse Finance,0,0.0005192307692307692,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+114,Inverse Finance,0,0.07542801874050181,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+115,Inverse Finance,0,0.07542801874050181,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+116,Inverse Finance,0,0.07542801874050181,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+117,Inverse Finance,0,0.07542801874050181,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+118,Kashi,0,0.06904560654892286,0,0.14,"{'min_samples_leaf': 1, 'class_weight': None}",337,0
+119,Kashi,0,0.06904560654892286,0,0.14,"{'min_samples_leaf': 1, 'class_weight': None}",337,0
+120,Kashi,0,0.0,0,0.14,"{'min_samples_leaf': 1, 'class_weight': None}",337,0
+121,Kashi,1,0.06904560654892286,0,0.14,"{'min_samples_leaf': 1, 'class_weight': None}",337,0
+122,Kashi,1,0.45,1,0.14,"{'min_samples_leaf': 1, 'class_weight': None}",337,0
+123,Lava Lending,0,0.07281798242919361,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+124,Lava Lending,0,0.07281798242919361,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+125,Lava Lending,0,0.07281798242919361,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+126,Lava Lending,0,0.07281798242919361,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+127,Lava Lending,0,0.07281798242919361,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+128,Lava Lending,0,0.07281798242919361,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+129,Lava Lending,0,0.07281798242919361,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+130,Lava Lending,0,0.145,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+131,Lava Lending,0,0.34,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+132,Lava Lending,1,0.285,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+133,Lava Lending,0,0.305,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+134,Lava Lending,0,0.07281798242919361,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+135,Lava Lending,0,0.07281798242919361,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+136,Lava Lending,0,0.07281798242919361,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+137,Lava Lending,0,0.07281798242919361,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+138,Lava Lending,0,0.035,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+139,Lava Lending,0,0.02,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+140,Lava Lending,0,0.07281798242919361,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+141,Lava Lending,0,0.07281798242919361,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+142,Lava Lending,1,0.07281798242919361,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+143,Lodestar,0,0.07188929350347861,0,0.15,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+144,Lodestar,0,0.07188929350347861,0,0.15,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+145,Lodestar,0,0.07188929350347861,0,0.15,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+146,Lodestar,0,0.07188929350347861,0,0.15,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+147,Lodestar,0,0.07188929350347861,0,0.15,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+148,Lodestar,0,0.07188929350347861,0,0.15,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+149,Lodestar,0,0.07188929350347861,0,0.15,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+150,Lodestar,0,0.07188929350347861,0,0.15,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+151,Lodestar,0,0.07188929350347861,0,0.15,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+152,Lodestar,0,0.07188929350347861,0,0.15,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+153,Lodestar,1,0.6,1,0.15,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+154,MahaLend,0,0.07061189584017023,0,0.125,"{'min_samples_leaf': 1, 'class_weight': None}",339,0
+155,MahaLend,0,0.07061189584017023,0,0.125,"{'min_samples_leaf': 1, 'class_weight': None}",339,0
+156,MahaLend,1,0.07061189584017023,0,0.125,"{'min_samples_leaf': 1, 'class_weight': None}",339,0
+157,Market.xyz,0,0.07381460876848348,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+158,Market.xyz,0,0.17,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+159,Market.xyz,0,0.07381460876848348,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+160,Market.xyz,0,0.18,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+161,Market.xyz,0,0.07381460876848348,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+162,Market.xyz,0,0.07381460876848348,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+163,Market.xyz,0,0.125,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+164,Market.xyz,0,0.07381460876848348,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+165,Market.xyz,0,0.07381460876848348,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+166,Market.xyz,0,0.2,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+167,Market.xyz,1,0.85,1,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+168,MetaLend,1,0.018435908345484846,0,0.205,"{'min_samples_leaf': 1, 'class_weight': None}",341,0
+169,Midas Capital,0,0.07418656317788376,0,0.265,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+170,Midas Capital,0,0.07418656317788376,0,0.265,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+171,Midas Capital,0,0.07418656317788376,0,0.265,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+172,Midas Capital,0,0.245,0,0.265,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+173,Midas Capital,0,0.07418656317788376,0,0.265,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+174,Midas Capital,0,0.07418656317788376,0,0.265,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+175,Midas Capital,0,0.07418656317788376,0,0.265,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+176,Midas Capital,0,0.07418656317788376,0,0.265,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+177,Midas Capital,0,0.07418656317788376,0,0.265,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+178,Midas Capital,0,0.07418656317788376,0,0.265,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+179,Minterest,0,0.07443231078831487,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+180,Minterest,0,0.07443231078831487,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+181,Minterest,0,0.07443231078831487,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+182,Minterest,0,0.07443231078831487,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+183,Minterest,0,0.07443231078831487,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+184,Minterest,0,0.07443231078831487,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+185,Minterest,0,0.07443231078831487,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+186,Minterest,0,0.07443231078831487,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+187,Minterest,0,0.07443231078831487,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+188,Minterest,0,0.07443231078831487,0,0.35,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+189,Morpho Blue,0,0.07052919597582825,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+190,Morpho Blue,0,0.03,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+191,Morpho Blue,0,0.07052919597582825,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+192,Morpho Blue,0,0.07052919597582825,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+193,Morpho Blue,0,0.07052919597582825,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+194,Morpho Blue,0,0.67,1,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+195,Morpho Blue,0,0.07052919597582825,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+196,Morpho Blue,0,0.07052919597582825,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+197,Morpho Blue,0,0.0,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+198,Morpho Blue,0,0.255,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+199,Morpho Blue,1,0.07052919597582825,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+200,Nereus/NXUSD,1,0.745,1,0.165,"{'min_samples_leaf': 1, 'class_weight': None}",341,0
+201,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+202,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+203,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+204,Onyx,0,0.0,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+205,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+206,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+207,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+208,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+209,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+210,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+211,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+212,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+213,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+214,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+215,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+216,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+217,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+218,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+219,Onyx,0,0.07810462486171932,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+220,Onyx,0,0.05,0,0.365,"{'min_samples_leaf': 1, 'class_weight': None}",322,0
+221,Paribus,0,0.06769284893774577,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",332,1
+222,Paribus,0,0.06769284893774577,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",332,1
+223,Paribus,0,0.06769284893774577,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",332,1
+224,Paribus,0,0.06769284893774577,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",332,1
+225,Paribus,0,0.06769284893774577,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",332,1
+226,Paribus,0,0.06769284893774577,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",332,1
+227,Paribus,0,0.06769284893774577,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",332,1
+228,Paribus,0,0.0,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",332,1
+229,Paribus,1,0.06769284893774577,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",332,1
+230,Pawnfi,0,0.07215684658359904,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+231,Pawnfi,0,0.07215684658359904,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+232,Pawnfi,0,0.07215684658359904,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+233,Pawnfi,0,0.07215684658359904,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+234,Pawnfi,0,0.07215684658359904,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+235,Pawnfi,0,0.07215684658359904,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+236,Pawnfi,0,0.055,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+237,Pawnfi,0,0.07215684658359904,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+238,Pawnfi,0,0.07215684658359904,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+239,Pawnfi,0,0.07215684658359904,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+240,Pawnfi,1,0.07215684658359904,0,0.425,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+241,Prime,0,0.07453185028551487,0,0.235,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+242,Prime,0,0.8,1,0.235,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+243,Prime,0,0.07453185028551487,0,0.235,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+244,Prime,0,0.07453185028551487,0,0.235,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+245,Prime,0,0.07453185028551487,0,0.235,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+246,Prime,0,0.07453185028551487,0,0.235,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+247,Prime,0,0.07453185028551487,0,0.235,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+248,Prime,0,0.07453185028551487,0,0.235,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+249,Prime,0,0.17,0,0.235,"{'min_samples_leaf': 1, 'class_weight': None}",333,0
+250,Prisma,0,0.07530533331518922,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+251,Prisma,0,0.07530533331518922,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+252,Prisma,0,0.07530533331518922,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+253,Prisma,0,0.07530533331518922,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+254,Prisma,0,0.07530533331518922,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+255,Prisma,0,0.0,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+256,Prisma,0,0.07530533331518922,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+257,Prisma,0,0.07530533331518922,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+258,Prisma,0,0.07530533331518922,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+259,Prisma,0,0.07530533331518922,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+260,Radiant,0,0.06976679031916726,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+261,Radiant,0,0.06976679031916726,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+262,Radiant,0,0.06976679031916726,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+263,Radiant,0,0.06976679031916726,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+264,Radiant,0,0.06976679031916726,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+265,Radiant,0,0.06976679031916726,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+266,Radiant,0,0.06976679031916726,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+267,Radiant,0,0.06976679031916726,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+268,Radiant,0,0.06976679031916726,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+269,Radiant,0,0.06976679031916726,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+270,Radiant,1,0.06976679031916726,0,0.4,"{'min_samples_leaf': 1, 'class_weight': None}",330,1
+271,Rari Fuse,0,0.07478993878334544,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+272,Rari Fuse,0,0.15,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+273,Rari Fuse,0,0.07478993878334544,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+274,Rari Fuse,0,0.045,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+275,Rari Fuse,0,0.07478993878334544,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+276,Rari Fuse,0,0.19,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+277,Rari Fuse,0,0.07478993878334544,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+278,Rari Fuse,0,0.115,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+279,Rari Fuse,0,0.07478993878334544,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+280,Rari Fuse,0,0.07478993878334544,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+281,Rari Fuse,1,0.57,1,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+282,Roe Finance,0,0.06696480852430668,0,0.2,"{'min_samples_leaf': 1, 'class_weight': None}",338,1
+283,Roe Finance,0,0.085,0,0.2,"{'min_samples_leaf': 1, 'class_weight': None}",338,1
+284,Roe Finance,1,0.06696480852430668,0,0.2,"{'min_samples_leaf': 1, 'class_weight': None}",338,1
+285,Seneca,1,0.0673522292982927,0,0.285,"{'min_samples_leaf': 1, 'class_weight': None}",340,1
+286,Sentiment,0,0.07228833294533456,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+287,Sentiment,0,0.07228833294533456,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+288,Sentiment,0,0.07228833294533456,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+289,Sentiment,0,0.07228833294533456,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+290,Sentiment,0,0.07228833294533456,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+291,Sentiment,0,0.07228833294533456,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+292,Sentiment,0,0.07228833294533456,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+293,Sentiment,0,0.07228833294533456,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+294,Sentiment,0,0.07228833294533456,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+295,Sentiment,0,0.07228833294533456,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+296,Sentiment,1,0.07228833294533456,0,0.375,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+297,Sturdy,0,0.07526932600979085,0,0.37,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+298,Sturdy,0,0.0,0,0.37,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+299,Sturdy,0,0.07526932600979085,0,0.37,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+300,Sturdy,0,0.07526932600979085,0,0.37,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+301,Sturdy,0,0.07526932600979085,0,0.37,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+302,Sturdy,0,0.07526932600979085,0,0.37,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+303,Sturdy,0,0.07526932600979085,0,0.37,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+304,Sturdy,0,0.07526932600979085,0,0.37,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+305,Sturdy,0,0.07526932600979085,0,0.37,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+306,Sturdy,0,0.375,1,0.37,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+307,Themis,0,0.07591161781499205,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+308,Themis,0,0.07591161781499205,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+309,Themis,0,0.07591161781499205,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+310,Themis,0,0.07591161781499205,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+311,Themis,0,0.07591161781499205,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+312,Themis,0,0.07591161781499205,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+313,Themis,0,0.07591161781499205,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+314,Themis,0,0.07591161781499205,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+315,Themis,0,0.07591161781499205,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+316,Themis,0,0.07591161781499205,0,0.215,"{'min_samples_leaf': 1, 'class_weight': None}",332,0
+317,UniLend,0,0.165,0,0.2,"{'min_samples_leaf': 1, 'class_weight': None}",339,0
+318,UniLend,1,0.0666728551646325,0,0.2,"{'min_samples_leaf': 1, 'class_weight': None}",339,0
+319,UniLend,1,0.0666728551646325,0,0.2,"{'min_samples_leaf': 1, 'class_weight': None}",339,0
+320,UwU Lend,0,0.07549734905367572,0,0.27,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+321,UwU Lend,0,0.07549734905367572,0,0.27,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+322,UwU Lend,0,0.07549734905367572,0,0.27,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+323,UwU Lend,0,0.07549734905367572,0,0.27,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+324,UwU Lend,0,0.07549734905367572,0,0.27,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+325,UwU Lend,0,0.07549734905367572,0,0.27,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+326,UwU Lend,0,0.07549734905367572,0,0.27,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+327,UwU Lend,0,0.07549734905367572,0,0.27,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+328,UwU Lend,0,0.07549734905367572,0,0.27,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+329,UwU Lend,0,0.0,0,0.27,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+330,UwU Lend,1,0.655,1,0.27,"{'min_samples_leaf': 1, 'class_weight': None}",331,0
+331,Wise Lending,0,0.435,1,0.2,"{'min_samples_leaf': 1, 'class_weight': None}",339,0
+332,Wise Lending,0,0.4,1,0.2,"{'min_samples_leaf': 1, 'class_weight': None}",339,0
+333,Wise Lending,0,0.07377796026033347,0,0.2,"{'min_samples_leaf': 1, 'class_weight': None}",339,0
+334,XCarnival,1,0.06980466691513013,0,0.195,"{'min_samples_leaf': 1, 'class_weight': None}",341,0
+335,Zenterest,1,0.01,0,0.195,"{'min_samples_leaf': 1, 'class_weight': None}",341,0
+336,bZx,1,0.06972206034175159,0,0.2,"{'min_samples_leaf': 1, 'class_weight': None}",341,0
+337,dForce,0,0.07150175902336897,0,0.155,"{'min_samples_leaf': 1, 'class_weight': None}",337,1
+338,dForce,0,0.07150175902336897,0,0.155,"{'min_samples_leaf': 1, 'class_weight': None}",337,1
+339,dForce,0,0.07150175902336897,0,0.155,"{'min_samples_leaf': 1, 'class_weight': None}",337,1
+340,dForce,1,0.07150175902336897,0,0.155,"{'min_samples_leaf': 1, 'class_weight': None}",337,1
+341,kTAF market,1,0.665,1,0.235,"{'min_samples_leaf': 1, 'class_weight': None}",341,0
