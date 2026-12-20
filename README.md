@@ -43,9 +43,9 @@ note giving its inputs, outputs and run time.
 
 ## Environment
 
-The notebooks were run on Google Colab (standard Python 3 runtime); the dashboard runs on Streamlit Community Cloud with
-Python 3.12. Main packages: scikit-learn 1.6.1, XGBoost 3.4.1, imbalanced-learn 0.14.2, SHAP 0.54.1 and Streamlit 1.67.0
-(full list in `requirements.txt`). The random seed is 42 everywhere.
+The notebooks were run on Google Colab with Python 3.13.18, scikit-learn 1.6.1, XGBoost 3.4.1, imbalanced-learn 0.14.2,
+pandas 2.2.3, NumPy 2.4.6 and Matplotlib 3.10.0. The dashboard runs on Streamlit Community Cloud with Python 3.12, Streamlit
+1.67.0, SHAP 0.54.1 and the same scikit-learn and XGBoost versions (pandas 3.1.1 and NumPy 2.5.5 there; see `requirements.txt`). The random seed is 42 everywhere.
 
 To run locally:
 
