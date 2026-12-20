@@ -4,9 +4,10 @@
 
 | Item | Value |
 |---|---|
-| Notebooks | Google Colab, standard Python 3 runtime (CPU) |
+| Notebooks | Google Colab, Python 3.13.18 (standard CPU runtime) |
 | Dashboard | Streamlit Community Cloud, Python 3.12 (also tested locally with Python 3.12.3) |
-| Main packages | scikit-learn 1.6.1, XGBoost 3.4.1, imbalanced-learn 0.14.2, SHAP 0.54.1, Streamlit 1.67.0, pandas 3.1.1, NumPy 2.5.5 (`requirements.txt`) |
+| Notebook packages | scikit-learn 1.6.1, XGBoost 3.4.1, imbalanced-learn 0.14.2, pandas 2.2.3, NumPy 2.4.6, Matplotlib 3.10.0 |
+| Dashboard packages | Streamlit 1.67.0, SHAP 0.54.1, scikit-learn 1.6.1, XGBoost 3.4.1, pandas 3.1.1, NumPy 2.5.5 (`requirements.txt`) |
 | Random seed | 42 for sampling normal users, model training (`random_state`), cross-validation splits, SMOTE, permutation importance and bootstrap resampling |
 
 ## Execution order and intermediate files
