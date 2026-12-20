@@ -1,0 +1,7 @@
+,Normal,Attacker
+Deployed a contract,4.7,77.4
+Called own contract (30d),2.8,45.3
+Funded by Tornado Cash,0.9,30.2
+Any failed transaction (30d),32.8,18.9
+Any token transfer (30d),92.1,30.2
+Any token approval (30d),85.5,20.8

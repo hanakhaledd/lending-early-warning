@@ -1,0 +1,47 @@
+protocol,attackers,normal,architecture,chain
+0vix,1,10,compound_fork,polygon
+Abracadabra,3,17,cdp,mainnet
+Ajna,1,1,isolated_market,mainnet
+Alkemi,1,4,compound_fork,mainnet
+Bao,1,0,compound_fork,mainnet
+BiFi,1,1,compound_fork,mainnet
+Bonq,1,10,cdp,polygon
+Compound,1,10,compound_fork,mainnet
+Cream Finance,2,20,compound_fork,mainnet
+Curve LlamaLend,1,10,isolated_market,mainnet
+Euler,1,10,isolated_market,mainnet
+HopeLend,1,10,aave_fork,mainnet
+Inverse Finance,1,10,compound_fork,mainnet
+Kashi,2,3,cdp,mainnet
+Lava Lending,2,20,aave_fork,arbitrum
+Lodestar,1,10,compound_fork,arbitrum
+MahaLend,1,2,aave_fork,mainnet
+Market.xyz,1,10,compound_fork,polygon
+MetaLend,1,0,compound_fork,mainnet
+Midas Capital,1,10,compound_fork,polygon
+Minterest,1,10,compound_fork,mantle
+Morpho Blue,1,10,isolated_market,mainnet
+Nereus/NXUSD,1,0,cdp,avalanche
+Onyx,2,20,compound_fork,mainnet
+Paribus,1,10,compound_fork,arbitrum
+Pawnfi,1,10,nft_lending,mainnet
+Prime,1,10,other_lending,hyperevm
+Prisma,1,10,cdp,mainnet
+Radiant,1,10,aave_fork,arbitrum
+Rari Fuse,1,10,compound_fork,mainnet
+Resupply,1,0,cdp,mainnet
+Roe Finance,1,2,other_lending,mainnet
+Seneca,1,0,cdp,mainnet
+Sentiment,1,10,other_lending,arbitrum
+Shezmu,1,0,cdp,mainnet
+Silo,1,0,isolated_market,mainnet
+Sturdy,1,10,aave_fork,mainnet
+Themis,1,10,aave_fork,arbitrum
+UniLend,2,1,other_lending,mainnet
+UwU Lend,1,10,aave_fork,mainnet
+Wise Lending,1,3,other_lending,mainnet
+XCarnival,1,0,nft_lending,mainnet
+Zenterest,1,0,compound_fork,mainnet
+bZx,1,0,other_lending,mainnet
+dForce,1,3,compound_fork,arbitrum
+kTAF market,1,0,compound_fork,mainnet
